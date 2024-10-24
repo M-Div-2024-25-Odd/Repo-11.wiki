@@ -1,5 +1,4 @@
-|     Activity - 3 : Morphological Chart       |
 
-|Serial No.| Subfunction | Mean 1| Mean 2 | Mean 3 | Mean 4 |
-|---|---|---|---|---|---|
-|1| Sense Paper | Photoelectric ![photoelectric](https://ie.rs-online.com/web/c/automation-control-gear/sensors/photoelectric-sensors/) | Infrared sensor | Ultrasonic sensor | Proximity sensor |
+
+![Screenshot 2024-10-24 113546](https://github.com/user-attachments/assets/83f6d2b7-839e-4d96-8316-0528527a5875)
+
