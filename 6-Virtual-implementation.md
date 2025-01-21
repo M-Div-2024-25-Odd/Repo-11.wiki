@@ -1,5 +1,5 @@
 # 6.1 3D Modelling 
-![image](https://github.com/user-attachments/assets/79ac3ca7-2ad5-46f8-b4c9-767334c50df4)
+![image](https://github.com/user-attachments/assets/24ba4927-1f29-4787-bad1-22a63779083a)
 
 
 # 6.2 Circuit diagram
