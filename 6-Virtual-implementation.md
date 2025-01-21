@@ -1,4 +1,8 @@
 # 6.1 3D Modelling 
+
+![WhatsApp Image 2025-01-05 at 21 17 14_bdb913f0](https://github.com/user-attachments/assets/00741c7b-e324-4969-9a1a-c442be16d2de)
+
+
 ![image](https://github.com/user-attachments/assets/24ba4927-1f29-4787-bad1-22a63779083a)
 
 
