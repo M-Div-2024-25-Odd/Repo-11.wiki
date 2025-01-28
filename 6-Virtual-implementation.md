@@ -1,6 +1,5 @@
 # 6.1 3D Modelling 
 
-![WhatsApp Image 2025-01-05 at 21 17 14_bdb913f0](https://github.com/user-attachments/assets/00741c7b-e324-4969-9a1a-c442be16d2de)
 
 
 ![image](https://github.com/user-attachments/assets/24ba4927-1f29-4787-bad1-22a63779083a)
@@ -21,9 +20,8 @@
 
 
 # 6.4Bills of materials (BOM)
+![Screenshot 2025-01-28 180120](https://github.com/user-attachments/assets/8f2bdd40-341d-4284-a09b-795f0e610651)
 
-![WhatsApp Image 2025-01-11 at 15 27 07_af6b4f13](https://github.com/user-attachments/assets/3bbb0f36-6fa9-404f-8e45-ed6d5569b479)
-![WhatsApp Image 2025-01-11 at 15 27 08_1aeb4246](https://github.com/user-attachments/assets/e78b97d9-e60a-4bcf-b358-989341a9efb5)
 
 
 # 6.5 Mechanisms and Resource specification
