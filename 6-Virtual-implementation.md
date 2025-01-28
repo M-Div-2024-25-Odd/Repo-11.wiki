@@ -4,6 +4,32 @@
 
 ![image](https://github.com/user-attachments/assets/24ba4927-1f29-4787-bad1-22a63779083a)
 
+# CONVEYOR BELT SUPPORT:
+
+![Screenshot 2025-01-28 213554](https://github.com/user-attachments/assets/e0b851f1-c5dc-4b71-be52-18f1d9239dc0)
+
+# CIRCULAR RING FOR SCOTCH AND YOKE MECHANISM:
+
+![Screenshot 2025-01-28 213904](https://github.com/user-attachments/assets/b3f070fd-3bee-421d-a8cd-306726267fca)
+
+# STAMPING UNIT:
+
+![Screenshot 2025-01-28 213849](https://github.com/user-attachments/assets/e42f6fb2-d79c-4344-b5fe-08e345852024)
+
+# BACK SUPPORT FOR SCOTCH AND YOKE MECAHNISM:
+
+![Screenshot 2025-01-28 213817](https://github.com/user-attachments/assets/bbd3521b-05bb-47cd-846c-ce926c4efdb5)
+
+# BASE:
+
+![Screenshot 2025-01-28 213729](https://github.com/user-attachments/assets/ce8afb67-9077-4b17-a452-cd945b1a8b97)
+
+# NYLON ROD:
+
+![Screenshot 2025-01-28 214049](https://github.com/user-attachments/assets/2e4b2a6d-b164-40e3-a805-d908f53e279d)
+
+
+
 
 # 6.2 Circuit diagram
 
